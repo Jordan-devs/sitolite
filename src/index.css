@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@theme {
+  --color-primary: #171717;
+  --color-secondary: #e17b22;
+  --color-text: #f2f0ef;
+  --color-card-white: #f1f1ef;
+  --color-card-black: #171818;
+  --color-card-black-hover: #1e1f1f;
+  --color-border: #ffffff1a;
+
+  --font-inter: "Inter", sans-serif;
+
+  --background-image-text-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  --background-image-hr: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+@layer base {
+  body {
+    font-family: var(--font-inter);
+  }
+
+  hr {
+    @apply h-[1px] bg-hr border-none;
+  }
+}
+
+@layer components {
+  .active {
+    @apply text-text lg:text-secondary;
+  }
+}
